@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="344" viewBox="0 0 960 344" role="img" aria-labelledby="title desc" xml:lang="ru">
+  <title id="title">Как разбиение по остовам отделяет химические семейства</title>
+  <desc id="desc">На условном примере одинаковые значки обозначают один остов. При случайном разбиении в обучении и тесте есть общие семейства. При разбиении по остовам каждое семейство целиком попадает в одну выборку.</desc>
+  <defs>
+    <circle id="a" r="14" fill="#24669d"/>
+    <path id="b" d="M0 -17 L16 13 H-16 Z" fill="#ba5c13"/>
+    <rect id="c" x="-13" y="-13" width="26" height="26" rx="3" fill="#82509a"/>
+  </defs>
+  <rect width="960" height="344" rx="16" fill="#f5f8fb"/>
+  <g font-family="DejaVu Sans, sans-serif" text-anchor="middle" fill="#17334b">
+    <text x="480" y="38" font-size="21">Один значок — одна молекула. Одна форма — общий остов.</text>
+    <path d="M480 66 V317" stroke="#c9d6e0" stroke-width="2"/>
+    <g font-size="23" font-weight="bold">
+      <text x="240" y="94">Случайное разбиение</text>
+      <text x="720" y="94">Разбиение по остовам</text>
+    </g>
+    <g font-size="18" fill="#485f73">
+      <text x="168" y="136">Обучение</text><text x="386" y="136">Тест</text>
+      <text x="648" y="136">Обучение</text><text x="866" y="136">Тест</text>
+    </g>
+    <g fill="#fff" stroke="#d5e1eb" stroke-width="2">
+      <rect x="30" y="150" width="276" height="110" rx="12"/>
+      <rect x="322" y="150" width="128" height="110" rx="12"/>
+      <rect x="510" y="150" width="276" height="110" rx="12"/>
+      <rect x="802" y="150" width="128" height="110" rx="12"/>
+    </g>
+    <g transform="translate(0 182)">
+      <use xlink:href="#a" x="69"/><use xlink:href="#b" x="135"/><use xlink:href="#c" x="201"/><use xlink:href="#a" x="267"/>
+      <use xlink:href="#c" x="360"/><use xlink:href="#b" x="412"/>
+      <use xlink:href="#a" x="549"/><use xlink:href="#a" x="615"/><use xlink:href="#a" x="681"/><use xlink:href="#a" x="747"/>
+      <use xlink:href="#c" x="840"/><use xlink:href="#c" x="892"/>
+    </g>
+    <g transform="translate(0 228)">
+      <use xlink:href="#b" x="69"/><use xlink:href="#c" x="135"/><use xlink:href="#a" x="201"/><use xlink:href="#b" x="267"/>
+      <use xlink:href="#a" x="360"/><use xlink:href="#c" x="412"/>
+      <use xlink:href="#b" x="549"/><use xlink:href="#b" x="615"/><use xlink:href="#b" x="681"/><use xlink:href="#b" x="747"/>
+      <use xlink:href="#c" x="840"/><use xlink:href="#c" x="892"/>
+    </g>
+    <g font-size="19" font-weight="bold">
+      <text x="240" y="305" fill="#9e4c11">В тесте есть знакомые остовы</text>
+      <text x="720" y="305" fill="#00675b">Все остовы в тесте новые</text>
+    </g>
+  </g>
+</svg>

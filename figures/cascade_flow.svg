@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350" role="img" aria-labelledby="title desc" xml:lang="ru">
+  <title id="title">Как работает каскад UCB с бюджетом 15%</title>
+  <desc id="desc">CatBoost оценивает 191 молекулу. Для 29 выбранных молекул объединяем прогнозы 2D и 3D, для 162 сохраняем оценку 2D. Из общего рейтинга берём первые 19.</desc>
+  <rect width="960" height="350" rx="16" fill="#f5f8fb"/>
+  <g font-family="DejaVu Sans, sans-serif" text-anchor="middle" fill="#17334b">
+    <text x="480" y="40" font-size="24" font-weight="bold">Как распределяется бюджет 3D в 15%</text>
+    <g fill="none" stroke-width="4">
+      <path d="M236 197 H258 Q278 197 278 177 V142 Q278 122 298 122 H320" stroke="#82509a"/>
+      <path d="M236 197 H258 Q278 197 278 217 V251 Q278 271 298 271 H320" stroke="#29659a"/>
+      <path d="M633 122 H652 Q672 122 672 142 V177 Q672 197 692 197 H712" stroke="#82509a"/>
+      <path d="M633 271 H652 Q672 271 672 251 V217 Q672 197 692 197 H712" stroke="#29659a"/>
+    </g>
+    <path d="M332 122 l-16 -9 v18 Z" fill="#82509a"/>
+    <path d="M332 271 l-16 -9 v18 Z" fill="#29659a"/>
+    <path d="M691 197 H713" stroke="#007464" stroke-width="4"/>
+    <path d="M724 197 l-16 -9 v18 Z" fill="#007464"/>
+    <rect x="22" y="124" width="215" height="146" rx="13" fill="#e0edf9"/>
+    <rect x="333" y="65" width="300" height="114" rx="13" fill="#f0e6f7"/>
+    <rect x="333" y="214" width="300" height="114" rx="13" fill="#e0edf9"/>
+    <rect x="725" y="124" width="213" height="146" rx="13" fill="#d6f2ed"/>
+    <g font-size="22" font-weight="bold">
+      <text x="130" y="165" fill="#205785">191 молекула</text>
+      <text x="483" y="99" fill="#703989">29 молекул</text>
+      <text x="483" y="249" fill="#205785">162 молекулы</text>
+      <text x="831" y="165" fill="#00675b">Весь рейтинг</text>
+    </g>
+    <g font-size="19">
+      <text x="130" y="204">CatBoost даёт</text>
+      <text x="130" y="232">оценку по 2D</text>
+      <text x="483" y="131">Добавляем Boltz-2</text>
+      <text x="483" y="158">и смешиваем оценки</text>
+      <text x="483" y="282">Сохраняем исходную</text>
+      <text x="483" y="309">оценку CatBoost</text>
+      <text x="831" y="204">Из 191 выбираем</text>
+      <text x="831" y="232">первые 19</text>
+    </g>
+  </g>
+</svg>

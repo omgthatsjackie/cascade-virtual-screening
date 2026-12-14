@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="232" viewBox="0 0 960 232" role="img" aria-labelledby="title desc" xml:lang="ru">
+  <title id="title">Как связаны IC₅₀ и pIC₅₀</title>
+  <desc id="desc">Каждый шаг вправо увеличивает pIC₅₀ на единицу и уменьшает концентрацию IC₅₀ в десять раз. Порог хита равен 7, или 100 наномолям на литр.</desc>
+  <rect width="960" height="232" rx="16" fill="#f5f8fb"/>
+  <g font-family="DejaVu Sans, sans-serif" text-anchor="middle" fill="#17334b">
+    <text x="480" y="38" font-size="22" font-weight="bold">Каждый шаг вправо снижает IC₅₀ в 10 раз</text>
+    <rect x="526" y="56" width="138" height="157" rx="12" fill="#d6f2ed"/>
+    <g font-size="21" text-anchor="start" font-weight="bold">
+      <text x="26" y="95">pIC₅₀</text>
+      <text x="26" y="166">IC₅₀</text>
+    </g>
+    <path d="M130 120 H918" stroke="#70889a" stroke-width="3"/>
+    <path d="M930 120 l-16 -9 v18 Z" fill="#70889a"/>
+    <g fill="#275d8b" stroke="#f5f8fb" stroke-width="3">
+      <circle cx="160" cy="120" r="8"/><circle cx="305" cy="120" r="8"/>
+      <circle cx="450" cy="120" r="8"/><circle cx="595" cy="120" r="11" fill="#007464"/>
+      <circle cx="740" cy="120" r="8"/><circle cx="885" cy="120" r="8"/>
+    </g>
+    <g font-size="26" font-weight="bold">
+      <text x="160" y="95">4</text><text x="305" y="95">5</text>
+      <text x="450" y="95">6</text><text x="595" y="95" fill="#00675b">7</text>
+      <text x="740" y="95">8</text><text x="885" y="95">9</text>
+    </g>
+    <g font-size="21">
+      <text x="160" y="166">100 мкМ</text><text x="305" y="166">10 мкМ</text>
+      <text x="450" y="166">1 мкМ</text><text x="595" y="166" fill="#00675b">100 нМ</text>
+      <text x="740" y="166">10 нМ</text><text x="885" y="166">1 нМ</text>
+    </g>
+    <text x="595" y="197" font-size="17" font-weight="bold" fill="#00675b">порог хита</text>
+  </g>
+</svg>
